@@ -13,10 +13,10 @@ parts of Glorious Core that matter most.
 
 ## Features
 
-- 4 DPI stages (100-26000, steps of 50) and a selectable active stage
+- 4 customizable DPI stages (100-26000 DPI) and a selectable active stage
+- DPI stage can be switched by pressing mouse DPI button
 - Polling rate (125 / 250 / 500 / 1000 Hz), lift-off distance (1 / 2 mm), debounce (0-16 ms), standby time (0-15 min, 0 = never)
 - Lighting: Off, Steady, Breathing, Seamless, Tail, Rave, Wave, Rainbow, Breathing Multi, with color, speed and brightness
-- Tray icon with quick DPI stage switching
 - Command-line interface for scripting
 - Settings are saved and re-sent when the app starts
 
@@ -27,6 +27,8 @@ parts of Glorious Core that matter most.
 | Model O 2 Wireless, **via the wireless dongle** | `093a:822d` | Works (tested on firmware 0265) |
 | Model O 2 Wireless over the USB cable | unknown | Untested, probably a different USB ID |
 | Other Glorious mice | - | Not supported |
+
+Applied settings stay when the mouse is connected over the USB cable.
 
 Tested on CachyOS (Arch Linux). Other distributions should work if they provide Python 3.9+ and PySide6.
 
@@ -81,8 +83,7 @@ Settings are stored in `~/.config/mo2w-control/config.json`.
 - Exactly four DPI stages. Core allows more, but the packet layout for 5+ stages has not been captured.
 - Key binding, macros and firmware update are not supported.
 - Battery level is not shown.
-- Wave, Tail, Rave, Rainbow and Breathing Multi were captured only at 50 % speed and brightness, so which slider controls which byte is assumed from the other effects.
-- The mouse is never read back. The app sends its own saved profile, so it cannot show settings made by another program.
+- Cannot show settings made by another program.
 
 ## Troubleshooting
 
