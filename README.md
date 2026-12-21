@@ -8,7 +8,8 @@ parts of Glorious Core that matter most.
 > "Model O 2 Wireless" are trademarks of their owners and are used here only to say which mouse the tool works with.
 > No code or files from Glorious Core are included; the protocol was worked out by observing USB traffic.
 
-<!-- Add a screenshot here: ![MO2W-control](screenshot.png) -->
+![MO2W-control](mo2w-settings.png)
+![MO2W-control](mo2w-lighting.png)
 
 ## Features
 
